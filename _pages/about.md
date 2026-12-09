@@ -95,14 +95,14 @@ Industry Experience
 
 <div class="exp-entry">
 <div class="exp-text" markdown="1">
-**AMD Research and Advanced Development** &nbsp;·&nbsp; *Jan 2026 – Present*  
+**AMD Research and Advanced Development** &nbsp;·&nbsp; *Jan 2026 – Dec 2026*  
 *Ph.D. Research Associate, AMD RAD*  
 *Mentors: [Erwei Wang](https://www.linkedin.com/in/erweiwang/), [Samuel Bayliss](https://www.linkedin.com/in/samuel-bayliss-38790614/)*  
-<span class="exp-project">An Agentic System for Efficient LLM Deployment on AIE NPUs</span>
+<span class="exp-project">NPUPilot: An Agentic System for Efficient LLM Deployment on AIE NPUs</span>
 
-- Built an agentic system that guides coding agents through kernel development and model composition for end-to-end LLM deployment on AMD XDNA&trade; 2 NPUs, combining a kernel database, reusable NPU engineering skills, and staged feedback on top of the open-source [MLIR-AIR](https://github.com/Xilinx/mlir-air) compiler flow. An early version was accepted by MLArchSys (co-located with ISCA 2026).
-- Autonomously deployed multiple previously unsupported LLMs end-to-end, achieving significant energy-efficiency gains over an iGPU baseline and large prefill and decode speedups over the coding agent alone, with less agent time and lower API cost.
-- Extended single-token decode megakernels to support DFlash speculative decoding through the agentic workflow, achieving 1.7–2.2× decode speedups over a production inference solution's autoregressive decoding.
+- Built NPUPilot, an agentic system that guides coding agents through kernel development and model composition for end-to-end LLM deployment on AMD XDNA&trade; 2 NPUs, combining a kernel database, reusable NPU engineering skills, and staged feedback on top of the open-source [MLIR-AIR](https://github.com/Xilinx/mlir-air) compiler flow, with the resulting NPU implementations merged upstream. The work was accepted by FPGA 2027; an early version appeared at MLArchSys (co-located with ISCA 2026).
+- Autonomously deployed six previously unsupported LLMs in 32–87 minutes each, achieving 3.0–9.0× energy-efficiency gains over an iGPU baseline; delivered 14.4× prefill and 38.5× decode speedups over the coding agent alone, with 64% less agent time and 51% lower API cost.
+- Extended single-token decode megakernels to support DFlash speculative decoding through the agentic workflow, achieving 1.7–2.2× decode speedups over FastFlowLM's production autoregressive decoding across three LLMs and five benchmarks.
 </div>
 <div class="exp-logo"><img src="{{ '/images/logos/amd.svg' | relative_url }}" alt="AMD"></div>
 </div>
