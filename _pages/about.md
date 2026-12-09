@@ -100,7 +100,7 @@ Industry Experience
 *Mentors: [Erwei Wang](https://www.linkedin.com/in/erweiwang/), [Samuel Bayliss](https://www.linkedin.com/in/samuel-bayliss-38790614/)*  
 <span class="exp-project">NPUPilot: An Agentic System for Efficient LLM Deployment on AIE NPUs</span>
 
-- Built NPUPilot, an agentic system that guides coding agents through kernel development and model composition for end-to-end LLM deployment on AMD XDNA&trade; 2 NPUs, combining a kernel database, reusable NPU engineering skills, and staged feedback on top of the open-source [MLIR-AIR](https://github.com/Xilinx/mlir-air) compiler flow, with the resulting NPU implementations merged upstream. The work was accepted by FPGA 2027; an early version appeared at MLArchSys (co-located with ISCA 2026).
+- Built NPUPilot, an agentic system that guides coding agents through kernel development and model composition for end-to-end LLM deployment on AMD XDNA&trade; 2 NPUs, combining a kernel database, reusable NPU engineering skills, and staged feedback on top of the open-source [MLIR-AIR](https://github.com/Xilinx/mlir-air) compiler flow, with the resulting NPU implementations merged upstream. The work was accepted to appear at FPGA 2027; an early version appeared at MLArchSys (co-located with ISCA 2026).
 - Autonomously deployed six previously unsupported LLMs in 32–87 minutes each, achieving 3.0–9.0× energy-efficiency gains over an iGPU baseline; delivered 14.4× prefill and 38.5× decode speedups over the coding agent alone, with 64% less agent time and 51% lower API cost.
 - Extended single-token decode megakernels to support DFlash speculative decoding through the agentic workflow, achieving 1.7–2.2× decode speedups over FastFlowLM's production autoregressive decoding across three LLMs and five benchmarks.
 </div>
@@ -206,6 +206,10 @@ Academic Research
 
 Publications
 -----
+NPUPilot: An Agentic System for Efficient LLM Deployment on AIE NPUs [<i class="fab fa-github fa-lg"></i>](https://github.com/Xilinx/mlir-air) \
+**Jiajie Li**, Erwei Wang, Zhiru Zhang, Samuel Bayliss. \
+**[FPGA'27]** (to appear). _35th ACM/SIGDA International Symposium on Field-Programmable Gate Arrays, 2027_.
+
 From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs [<i class="fas fa-file-pdf fa-lg"></i>](https://arxiv.org/pdf/2606.07586) [<i class="fab fa-github fa-lg"></i>](https://github.com/Xilinx/mlir-air) \
 **Jiajie Li**, Erwei Wang, Zhiru Zhang, Samuel Bayliss. \
 **[MLArchSys'26]**. Workshop on ML for Computer Architecture and Systems, co-located with ISCA 2026. 

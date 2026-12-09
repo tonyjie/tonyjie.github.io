@@ -5,6 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 
+## NPUPilot: An Agentic System for Efficient LLM Deployment on AIE NPUs [<i class="fab fa-github fa-lg"></i>](https://github.com/Xilinx/mlir-air)
+**Jiajie Li**, Erwei Wang, Zhiru Zhang, Samuel Bayliss. \
+**[FPGA'27]** (to appear). _35th ACM/SIGDA International Symposium on Field-Programmable Gate Arrays, 2027_.
+
 ## From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs [<i class="fas fa-file-pdf fa-lg"></i>](https://arxiv.org/pdf/2606.07586) [<i class="fab fa-github fa-lg"></i>](https://github.com/Xilinx/mlir-air)
 **Jiajie Li**, Erwei Wang, Zhiru Zhang, Samuel Bayliss. \
 **[MLArchSys'26]**. Workshop on ML for Computer Architecture and Systems, co-located with ISCA 2026.
