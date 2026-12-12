@@ -109,8 +109,8 @@ Industry Experience
 
 <div class="exp-entry">
 <div class="exp-text" markdown="1">
-**ByteDance** &nbsp;·&nbsp; *Aug 2024 – Dec 2024*  
-*Research Scientist Intern, Machine Learning System team, Seed Foundation*  
+**ByteDance Seed** &nbsp;·&nbsp; *Aug 2024 – Dec 2024*  
+*Research Scientist Intern, Machine Learning System team*  
 *Mentors: [Wenlei Bao](https://www.linkedin.com/in/wenlei-bao-95064b58/), [Li-Wen Chang](https://lchang20.github.io/)*  
 <span class="exp-project">Characterizing High-Performance LLM Kernels on NVIDIA GPUs</span>
 
