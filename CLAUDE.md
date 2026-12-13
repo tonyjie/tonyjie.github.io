@@ -38,12 +38,12 @@ Each institutional entry uses a flex layout defined inline at the top of `_pages
 
 The Minimal Mistakes default page width caps at ~925px and reserves space for a right sidebar that doesn't exist on this page. The inline `<style>` block in `about.md` overrides this with `#main { max-width: 1400px }` and reclaims the right padding. Don't be surprised by the !important rules — they're needed to defeat the theme's Susy grid.
 
-## Publications appear in TWO places
+## Publications live only on the homepage
 
-When adding or editing a paper, update **both**:
+The separate `/publications/` page was removed (Dec 2026); `/publications/` now redirects to the homepage. Edit papers in `_pages/about.md`:
 
-- `_pages/about.md` — the Publications section on the homepage
-- `_pages/publications.md` — the `/publications/` page
+- **Selected Publications** — markdown entries
+- **Other Publications** — inside a collapsible `<details>` block written as plain HTML (Kramdown does not parse markdown inside `<details>`)
 
 Common gotchas:
 - Don't put a trailing `\` after a `## ...` heading line. Heading lines don't accept the backslash-as-line-break syntax and render `\` literally.
