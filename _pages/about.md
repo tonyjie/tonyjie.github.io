@@ -226,7 +226,7 @@ HeteroHalide: From Image Processing DSL to Efficient FPGA Acceleration [<i class
 <div>
 <p>Programming AMD XDNA NPUs with Open-source Compiler Tools: A FlashAttention Case Study <a href="https://arxiv.org/pdf/2609.21264"><i class="fas fa-file-pdf fa-lg"></i></a><br>
 Erwei Wang, Ephrem Wu, Victor J. B. Jung, <strong>Jiajie Li</strong>, Andre Rosti, Joseph Melber, Samuel Bayliss.<br>
-<strong>[FPGA'27]</strong> Poster (to appear). <em>35th ACM/SIGDA International Symposium on Field-Programmable Gate Arrays, 2027</em>.</p>
+arXiv:2609.21264, 2026.</p>
 <p>Deploying SmolVLA Model on an AMD XDNA NPU <a href="https://ieeexplore.ieee.org/abstract/document/11552718"><i class="fas fa-file-pdf fa-lg"></i></a><br>
 Xiaoyu Liang, Elaine Cao, Chun-Ning Kao, David Lin, <strong>Jiajie Li</strong>, Zhiru Zhang.<br>
 <strong>[FCCM'26]</strong>. The International Symposium on Field-Programmable Custom Computing Machines, 2026.</p>
